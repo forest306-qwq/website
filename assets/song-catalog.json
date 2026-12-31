@@ -14,6 +14,21 @@
       "cover": "https://p1.music.126.net/0AYWra9rCzgeprGp6OUyUw==/868614185993997.jpg"
     }
   },
+  "185726": {
+    "id": 185726,
+    "name": "再见",
+    "artists": [
+      {
+        "id": 6453,
+        "name": "张震岳"
+      }
+    ],
+    "album": {
+      "id": 18881,
+      "name": "再见",
+      "cover": "https://p1.music.126.net/gqPj8m67CY6-HTFFjHuEvQ==/109951172439752652.jpg"
+    }
+  },
   "2139294992": {
     "id": 2139294992,
     "name": "花日",
